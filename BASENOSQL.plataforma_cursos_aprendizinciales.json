@@ -1,0 +1,95 @@
+[{
+  "_id": {
+    "$oid": "69a6109e7d357aa1b3cbeece"
+  },
+  "documento": "123456",
+  "nombre": "carla perez",
+  "correo": "carla@example.com",
+  "edad": 20,
+  "direccion": {
+    "departamento": "valle del cauca",
+    "ciudad": "cali",
+    "codigo": "760001"
+  },
+  "cursos": [
+    "curso de mongoBD",
+    "curso de python"
+  ],
+  "estado": "activo"
+},
+{
+  "_id": {
+    "$oid": "69a6109e7d357aa1b3cbeecf"
+  },
+  "documento": "3456897",
+  "nombre": "pablo lopez",
+  "correo": "pablo@example",
+  "edad": 18,
+  "direccion": {
+    "departamento": "cauca",
+    "ciudad": "popayan",
+    "codigo": "190001"
+  },
+  "cursos": [
+    "curso de java",
+    "curso de mongoBD"
+  ],
+  "estado": "activo"
+},
+{
+  "_id": {
+    "$oid": "69a6109e7d357aa1b3cbeed0"
+  },
+  "documento": "2345892",
+  "nombre": "marisol ruiz",
+  "correo": "marisol@example.com",
+  "edad": 24,
+  "direccion": {
+    "departamento": "antioquia",
+    "ciudad": "medellin",
+    "codigo": "050001"
+  },
+  "cursos": [
+    "curso de html",
+    "curso de css"
+  ],
+  "estado": "activo"
+},
+{
+  "_id": {
+    "$oid": "69a6109e7d357aa1b3cbeed1"
+  },
+  "documento": "234869",
+  "nombre": "santiago gomez",
+  "correo": "santiago@example.com",
+  "edad": 26,
+  "direccion": {
+    "departamento": "bolivar",
+    "ciudad": "cartagena",
+    "codigo": "130001"
+  },
+  "cursos": [
+    "curso de javascript",
+    "curso de mongoBD"
+  ],
+  "estado": "activo"
+},
+{
+  "_id": {
+    "$oid": "69a6109e7d357aa1b3cbeed2"
+  },
+  "documento": "1846321",
+  "nombre": "camila muñoz",
+  "correo": "camila@example.com",
+  "edad": 17,
+  "direccion": {
+    "departamento": "caldas",
+    "ciudad": "manizales",
+    "codigo": "170001"
+  },
+  "cursos": [
+    "curso de python",
+    "curso de css"
+  ],
+  "estado": "activo"
+}]
